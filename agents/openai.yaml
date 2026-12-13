@@ -1,0 +1,4 @@
+interface:
+  display_name: "绯晶星轨 · Ruby Orbit"
+  short_description: "用白场、绯红切面晶体和细线星轨设计演示、网站、游戏界面与印刷品"
+  default_prompt: "使用 $ruby-orbit 设计一套绯晶星轨风格的主菜单、设置页和档案页。"
