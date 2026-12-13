@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绯晶星轨 / RUBY ORBIT · 界面构图观察</title>
+<style>
+  @font-face {
+    font-family: Cinzel;
+    src: url("./fonts/Cinzel.ttf") format("truetype");
+    font-weight: 400 900;
+  }
+  :root {
+    --ink: #313131;
+    --muted: #555;
+    --rule: #afafaf;
+    --ruby: #870c27;
+    --latin: Cinzel, "Palatino Linotype", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body, h1, h2, h3, p, figure { margin: 0; }
+  body {
+    color: var(--ink);
+    font: 11pt/18pt "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  @page { size: A4 portrait; margin: 21mm 21mm 22mm 23mm; }
+  @page :left { margin-right: 23mm; margin-left: 21mm; }
+  .page {
+    min-height: 253.5mm;
+    display: flex;
+    flex-direction: column;
+    break-before: page;
+  }
+  .page:first-of-type { break-before: auto; }
+  @media screen {
+    body { background: #eaeae7; }
+    .page {
+      background: #fff;
+      width: 210mm;
+      min-height: 297mm;
+      padding: 21mm 21mm 22mm 23mm;
+      margin: 8mm auto;
+    }
+    .page:nth-of-type(even) { padding-inline: 21mm 23mm; }
+  }
+  h1, h2, h3 { font-weight: 400; }
+  .latin { font-family: var(--latin); letter-spacing: .065em; }
+  .rule {
+    display: flex;
+    align-items: center;
+    gap: 4mm;
+    color: var(--muted);
+    font-size: 9pt;
+    line-height: 13pt;
+  }
+  .line { flex: 1; height: .55pt; background: var(--rule); }
+  .diamond {
+    display: inline-block;
+    width: 1.65mm;
+    height: 1.65mm;
+    transform: rotate(45deg);
+    background: var(--ruby);
+  }
+  .cover { text-align: center; align-items: center; }
+  .hero {
+    width: 100%;
+    margin: 3mm auto 9mm;
+    background: center / 100% auto no-repeat url("./dust.svg");
+  }
+  .hero img { display: block; margin: auto; width: 142mm; }
+  h1 { font-size: 37pt; line-height: 45pt; }
+  .name {
+    display: block;
+    margin-top: 4mm;
+    color: var(--ruby);
+    font-size: 21pt;
+    line-height: 30pt;
+    letter-spacing: .34em;
+    text-indent: .34em;
+  }
+  .subtitle { margin-top: 9mm; color: var(--muted); letter-spacing: .18em; text-indent: .18em; }
+  .imprint { width: 88mm; margin-top: auto; padding-top: 12mm; }
+  .imprint .latin { letter-spacing: .13em; }
+  .folio .latin:last-child { color: var(--ruby); font-size: 12pt; }
+  h2 { font-size: 25pt; line-height: 35pt; letter-spacing: .05em; margin: 11mm 0 4mm; }
+  .lead { margin-bottom: 4mm; }
+  .study {
+    display: grid;
+    grid-template-columns: 77mm 1fr;
+    gap: 11mm;
+    align-items: center;
+    padding: 9.5mm 0;
+    break-inside: avoid;
+  }
+  .stage {
+    position: relative;
+    aspect-ratio: 1280 / 588;
+    outline: .5pt solid var(--rule);
+    background: #fefefe;
+  }
+  .stage > * { position: absolute; display: block; }
+  .stage svg { width: 100%; height: 100%; }
+  .menu .crystal { height: 82%; top: 9%; left: 35.7%; transform: translateX(-50%); }
+  .menu .action { width: 20.5%; left: 60%; top: 61.8%; transform: translate(-50%,-50%); }
+  .detail .crystal { height: 68%; top: 16%; left: 24.2%; transform: translateX(-50%); }
+  .archive img { width: 41%; left: 12.8%; top: 11.1%; }
+  figcaption {
+    color: var(--muted);
+    display: flex;
+    justify-content: center;
+    gap: 7mm;
+    font-size: 9pt;
+    line-height: 13pt;
+    margin-top: 2.5mm;
+    font-variant-numeric: tabular-nums;
+  }
+  figcaption span:first-of-type { color: var(--ruby); }
+  .row-title { display: flex; align-items: center; gap: 3mm; margin-bottom: 3mm; }
+  h3 { font-size: 15pt; line-height: 21pt; letter-spacing: .06em; }
+  time { font-size: 11pt; line-height: 15pt; color: var(--ruby); }
+  .source {
+    margin-top: auto;
+    padding-top: 3mm;
+    border-top: .55pt solid var(--rule);
+    font-size: 9pt;
+    line-height: 15pt;
+    color: var(--muted);
+    break-inside: avoid;
+  }
+</style>
+</head>
+<body>
+<!-- 本地打开后按 A4、100% 打印，关闭浏览器页眉页脚，启用背景图形。 -->
+<section class="page cover">
+  <div class="hero"><img src="./crest.svg" alt="断环中的冰晶簇，金丝环绕绯红晶芯"></div>
+  <h1><span class="latin" lang="en">RUBY ORBIT</span><span class="name">绯晶星轨</span></h1>
+  <p class="subtitle">界面构图观察</p>
+  <footer class="rule imprint">
+    <i class="line"></i><i class="diamond"></i>
+    <span class="latin" lang="en">VOL. 01</span>
+    <i class="diamond"></i><i class="line"></i>
+  </footer>
+</section>
+
+<section class="page">
+  <header class="rule folio">
+    <span class="latin" lang="en">RUBY ORBIT</span><i class="line"></i><i class="diamond"></i><span class="latin">02</span>
+  </header>
+  <h2>红芯与文字的距离</h2>
+  <p class="lead">从主菜单切到设置页，红芯和文字一起左移，仍相隔约两成屏宽。<br>存档页把间距拉到三成，给环绕红芯的七枚晶体留出空间。</p>
+
+  <!-- 每个 study 是一组图文。示意图沿用去黑边后的 1280 × 588 坐标，深灰线代指文字。 -->
+  <article class="study">
+    <figure>
+      <div class="stage menu" role="img" aria-label="左侧晶簇，右侧四行菜单和一枚长菱形">
+        <img class="crystal" src="./crest.svg" alt="">
+        <img class="action" src="./action.svg" alt="">
+        <svg viewBox="0 0 1280 588" fill="none" aria-hidden="true">
+          <path stroke="#555" stroke-width="3" d="M666 206h33m-33 29h33m-33 29h33m-33 30h33"/>
+          <path fill="#313131" d="m666 199 7 7-7 7-7-7zm0 29 7 7-7 7-7-7zm0 29 7 7-7 7-7-7zm0 30 7 7-7 7-7-7z"/>
+          <path stroke="#474749" stroke-width="9" d="M704 206h128M704 235h87M704 264h113M704 294h66"/>
+          <path stroke="#888" stroke-width="7" d="M848 206h42M807 235h31M833 264h28M786 294h31"/>
+          <path stroke="#aaa" stroke-width="3" d="M629 434h278"/>
+        </svg>
+      </div>
+      <figcaption><span>红芯 36%</span><span>文字起点 55%</span></figcaption>
+    </figure>
+    <div>
+      <div class="row-title"><h3>主菜单</h3><i class="line"></i><time class="latin" datetime="PT9S">00:09</time></div>
+      <p>左侧的冰晶簇占画面高度的一半。<br>右侧四枚小菱点引出双语菜单，<br>下方的绯红长菱形突出主操作。</p>
+    </div>
+  </article>
+
+  <article class="study">
+    <figure>
+      <div class="stage detail" role="img" aria-label="晶簇缩小并左移，右侧参数与滑轨成列对齐">
+        <img class="crystal" src="./crest.svg" alt="">
+        <svg viewBox="0 0 1280 588" fill="none" aria-hidden="true">
+          <path stroke="#313131" stroke-width="14" d="M531 102h152"/>
+          <path stroke="#aaa" stroke-width="3" d="M531 133h552M531 207h552M531 469h552"/>
+          <path stroke="#870c27" stroke-width="10" d="M531 173h74"/>
+          <path stroke="#777" stroke-width="8" d="M642 173h75m37 0h75m37 0h75M531 252h121M531 305h93M531 358h139M531 411h114"/>
+          <path stroke="#999" stroke-width="4" d="M752 252h331M752 305h331M752 358h331M752 411h331"/>
+          <path fill="#870c27" d="m978 241 11 11-11 11-11-11zm-107 53 11 11-11 11-11-11zm151 53 11 11-11 11-11-11zm-69 53 11 11-11 11-11-11z"/>
+        </svg>
+      </div>
+      <figcaption><span>红芯 24%</span><span>文字起点 42%</span></figcaption>
+    </figure>
+    <div>
+      <div class="row-title"><h3>设置</h3><i class="line"></i><time class="latin" datetime="PT30S">00:30</time></div>
+      <p>晶簇缩小后，右栏占到约四成屏宽。<br>横线把页签与下方的设置项分开。<br>参数和滑轨分成两列，方便逐行对照。</p>
+    </div>
+  </article>
+
+  <article class="study">
+    <figure>
+      <div class="stage archive" role="img" aria-label="七个节点围绕红芯，折线指向已锁定的存档，右侧显示详情">
+        <img src="./atlas.svg" alt="">
+        <svg viewBox="0 0 1280 588" fill="none" aria-hidden="true">
+          <path stroke="#313131" stroke-width="14" d="M789 133h180"/>
+          <path stroke="#aaa" stroke-width="3" d="M789 169h330M789 370h330"/>
+          <path stroke="#666" stroke-width="9" d="M789 219h195M789 257h269M789 295h231M789 333h126"/>
+          <path stroke="#870c27" stroke-width="9" d="M789 411h83"/>
+          <path stroke="#999" stroke-width="8" d="M901 411h86m31 0h101"/>
+        </svg>
+      </div>
+      <figcaption><span>红芯 31%</span><span>文字起点 62%</span></figcaption>
+    </figure>
+    <div>
+      <div class="row-title"><h3>存档</h3><i class="line"></i><time class="latin" datetime="PT50S">00:50</time></div>
+      <p>冰晶沿椭圆轨道排开，中央只留红芯。<br>锁定存档后，折线指向选中的晶体，<br>右栏显示这份存档的详情。</p>
+    </div>
+  </article>
+  <footer class="source">
+    <p>取样自夕风寒在哔哩哔哩发布的视频 BV14qyGzrEmP。左图为构图示意，灰线代表文字。</p>
+    <p>横向位置按去黑边后的画面宽度估算，左缘为 0%，右缘为 100%。</p>
+  </footer>
+</section>
+</body>
+</html>

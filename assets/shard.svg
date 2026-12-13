@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 222">
+<title>冰晶节点</title>
+<defs><linearGradient id="ro-shard" x2=".99" y2=".7"><stop stop-color="#FDFDFD"/><stop offset=".4" stop-color="#C9E0ED"/><stop offset=".63" stop-color="#FAE8F6"/><stop offset=".84" stop-color="#C0AFC7"/><stop offset="1" stop-color="#37475B"/></linearGradient></defs>
+<g stroke-linejoin="round">
+<path fill="url(#ro-shard)" stroke="#252D38" stroke-width="2.3" d="M8 68 66 4 100 57 74 124 46 218 30 125Z"/>
+<path fill="#222838" d="m8 68 36 28 2 122-16-93Z"/><path fill="#50667D" d="m8 68 31 38-9-46 36-56Z"/>
+<path fill="#FFF" d="m11 68 55-64-36 59 15 37Z"/><path fill="#F8D6EE" d="m100 57-26 67-12-52Z"/>
+<path fill="#AAA1BA" d="m100 57-26 67-24 69Z"/><path fill="#A8BFCD" d="m46 215-8-110 23-34Z"/>
+<path fill="#E3F5FE" d="m46 198 2-89 14-36Z"/><path fill="#FEFEFF" d="m66 4-4 68-26 16Z"/>
+<path fill="none" stroke="#343543" stroke-width=".9" d="m8 68 31 36 23-32 38-15M66 4l-4 68-16 144"/>
+</g></svg>
